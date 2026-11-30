@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<DLITM_AllowDownedTribute_Label>Allow gifting incapacitated pawns to Tribute Collector</DLITM_AllowDownedTribute_Label>
+	<DLITM_AllowDownedTribute_Desc>Allows gifting or selling incapacitated, injured, or legless prisoners to the Royal Tribute Collector (for royal favor).</DLITM_AllowDownedTribute_Desc>
+	<DLITM_AllowDownedOtherTraders_Label>Allow selling incapacitated pawns to relevant traders</DLITM_AllowDownedOtherTraders_Label>
+	<DLITM_AllowDownedOtherTraders_Desc>Allows selling or gifting incapacitated prisoners to traders who buy slaves (not for royal favor).</DLITM_AllowDownedOtherTraders_Desc>
+	<DLITM_DownedFavorAmount_Label>Royal favor for incapacitated prisoners: {0}</DLITM_DownedFavorAmount_Label>
+	<DLITM_DownedFavorAmount_Desc>Amount of royal favor gained for prisoners who are out of condition (incapacitated or unable to walk). Vanilla maximum is 3.</DLITM_DownedFavorAmount_Desc>
+	<DLITM_CarryDownedOnExit_Label>Caravan carries incapacitated pawns when leaving</DLITM_CarryDownedOnExit_Label>
+	<DLITM_CarryDownedOnExit_Desc>Caravan members will pick up and carry all incapacitated pawns belonging to their group when leaving the map, including those who collapsed after the trade.</DLITM_CarryDownedOnExit_Desc>
+</LanguageData>

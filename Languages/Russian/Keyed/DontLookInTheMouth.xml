@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LanguageData>
+	<DLITM_AllowDownedTribute_Label>Разрешить сдавать недееспособных пешек сборщику податей</DLITM_AllowDownedTribute_Label>
+	<DLITM_AllowDownedTribute_Desc>Позволяет передавать недееспособных, раненых или безногих пленников имперскому сборщику податей (за милость короны).</DLITM_AllowDownedTribute_Desc>
+	<DLITM_AllowDownedOtherTraders_Label>Разрешить сдавать недееспособных пешек соответствующим торговцам</DLITM_AllowDownedOtherTraders_Label>
+	<DLITM_AllowDownedOtherTraders_Desc>Позволяет продавать или дарить недееспособных пленников торговцам, принимающим рабов (не за милость короны).</DLITM_AllowDownedOtherTraders_Desc>
+	<DLITM_DownedFavorAmount_Label>Милость короны за недееспособных пленников: {0}</DLITM_DownedFavorAmount_Label>
+	<DLITM_DownedFavorAmount_Desc>Количество милости короны, получаемое за пленников не в кондиции (недееспособных или без ног). Максимум в ванильной игре — 3.</DLITM_DownedFavorAmount_Desc>
+	<DLITM_CarryDownedOnExit_Label>Караван уносит недееспособных пешек при уходе</DLITM_CarryDownedOnExit_Label>
+	<DLITM_CarryDownedOnExit_Desc>Участники каравана будут подбирать и уносить с карты всех недееспособных пешек своей группы, включая тех, кто потерял сознание после сделки.</DLITM_CarryDownedOnExit_Desc>
+</LanguageData>

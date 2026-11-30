@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://w3.org" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="headFur" x1="100%" y1="0%" x2="10%" y2="90%">
+      <stop offset="0%" stop-color="#472d1d" />
+      <stop offset="45%" stop-color="#784e35" />
+      <stop offset="100%" stop-color="#a87454" />
+    </linearGradient>
+
+    <linearGradient id="headShadow" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#5c3b26" />
+      <stop offset="100%" stop-color="#331e12" />
+    </linearGradient>
+
+    <radialGradient id="muzzleSkin" cx="38%" cy="42%" r="65%">
+      <stop offset="0%" stop-color="#edd3c2" />
+      <stop offset="55%" stop-color="#c29e88" />
+      <stop offset="100%" stop-color="#80614f" />
+    </radialGradient>
+
+    <linearGradient id="gumGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#b85662" />
+      <stop offset="50%" stop-color="#e68591" />
+      <stop offset="100%" stop-color="#993d48" />
+    </linearGradient>
+
+    <linearGradient id="toothEnamel" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="65%" stop-color="#f5eedc" />
+      <stop offset="100%" stop-color="#cfc2a5" />
+    </linearGradient>
+
+    <linearGradient id="goldTooth" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fff8bd" />
+      <stop offset="45%" stop-color="#ebbc00" />
+      <stop offset="85%" stop-color="#b88a00" />
+      <stop offset="100%" stop-color="#7a5900" />
+    </linearGradient>
+  </defs>
+
+  <!-- Масштабируем на весь холст без полей, чтобы хорошо читалось в мелком размере -->
+  <g transform="translate(-8, -4) scale(1.06)">
+    <!-- Далёкие ослиные/лошадиные уши в сильной перспективе -->
+    <path d="M 184 48 C 178 28 173 12 179 7 C 185 4 195 19 203 44 Z"
+          fill="#4f3321" stroke="#140d08" stroke-width="5.5" stroke-linejoin="round" />
+    <path d="M 213 56 C 224 31 236 12 245 16 C 251 20 241 44 227 65 Z"
+          fill="#5c3b26" stroke="#140d08" stroke-width="5.5" stroke-linejoin="round" />
+    <path d="M 217 54 C 224 35 234 22 238 24 C 241 26 234 43 224 60 Z" fill="#bd8f7b" />
+
+    <!-- Шея и череп, резко уходящие вглубь (перспектива широкоугольника) -->
+    <path d="M 168 46 C 188 36 220 42 232 65 C 245 88 238 128 222 159 C 208 186 187 205 164 213 L 58 109 C 96 82 137 61 168 46 Z"
+          fill="url(#headFur)" stroke="#140d08" stroke-width="7" stroke-linejoin="round" />
+
+    <!-- Скуловая тень -->
+    <path d="M 152 117 C 179 121 206 138 214 165 C 204 188 185 205 164 211 L 138 177 Z"
+          fill="url(#headShadow)" opacity="0.65" />
+
+    <!-- Растрёпанная чёлка между ушами -->
+    <path d="M 186 42 C 176 50 170 61 174 65 C 180 59 186 55 190 63 C 194 55 200 53 204 61 C 206 51 202 42 194 40 Z"
+          fill="#26160d" stroke="#140d08" stroke-width="4" stroke-linejoin="round" />
+
+    <!-- Дальний (левый) глаз -->
+    <path d="M 141 63 C 145 50 160 50 164 63 C 160 74 145 74 141 63 Z"
+          fill="#faf8f2" stroke="#140d08" stroke-width="4.5" />
+    <ellipse cx="152" cy="63" rx="5" ry="6.5" fill="#140d08" />
+    <circle cx="150" cy="60.5" r="2" fill="#ffffff" />
+
+    <!-- Ближний (правый) глаз -->
+    <path d="M 192 86 C 196 69 218 71 222 90 C 218 105 196 103 192 86 Z"
+          fill="#ffffff" stroke="#140d08" stroke-width="5" />
+    <ellipse cx="206" cy="88" rx="7" ry="9" transform="rotate(-12 206 88)" fill="#140d08" />
+    <circle cx="203" cy="84.5" r="2.8" fill="#ffffff" />
+    <path d="M 190 79 Q 207 64 224 83" fill="none" stroke="#1f120a" stroke-width="4" stroke-linecap="round" />
+
+    <!-- Вытянутая вперёд спинка носа со светотенью -->
+    <path d="M 156 74 L 191 97 L 152 136 L 71 103 Z" fill="#b88668" opacity="0.55" />
+    <path d="M 162 80 L 179 91 L 125 122 L 94 105 Z" fill="#edd3c2" opacity="0.5" />
+
+    <!-- Огромная мягкая морда на переднем плане (вид снизу-сбоку) -->
+    <path d="M 56 98 C 21 110 11 163 30 200 C 53 241 134 247 175 214 C 206 189 200 138 165 113 C 132 90 92 86 56 98 Z"
+          fill="url(#muzzleSkin)" stroke="#140d08" stroke-width="8" stroke-linejoin="round" />
+
+    <!-- Складка верхней губы над зубами -->
+    <path d="M 28 150 C 62 133 137 146 174 179" fill="none" stroke="#52392b" stroke-width="5.5" stroke-linecap="round" />
+
+    <!-- Крупные анатомические ноздри -->
+    <path d="M 42 127 C 40 108 59 100 72 111 C 80 119 72 138 55 138 C 46 138 42 133 42 127 Z"
+          fill="#1f120b" stroke="#140d08" stroke-width="4.5" />
+    <path d="M 103 136 C 105 113 130 109 143 123 C 151 134 141 157 120 155 C 107 153 102 144 103 136 Z"
+          fill="#1f120b" stroke="#140d08" stroke-width="5" />
+
+    <!-- Раскрытая пасть (вид снизу-сбоку в 3/4) -->
+    <path d="M 30 156 C 62 144 137 156 170 185 C 178 200 168 227 147 233 C 108 243 51 231 32 206 C 22 191 22 165 30 156 Z"
+          fill="#421017" stroke="#140d08" stroke-width="7" stroke-linejoin="round" />
+
+    <!-- Верхняя и нижняя дёсны -->
+    <path d="M 31 168 Q 102 158 168 189 L 168 179 Q 102 148 32 157 Z" fill="url(#gumGrad)" />
+    <path d="M 34 204 Q 100 221 156 222 L 152 231 Q 96 231 36 213 Z" fill="url(#gumGrad)" />
+
+    <!-- ЧЁТНОЕ КОЛИЧЕСТВО: 4 крупных верхних резца -->
+    <g stroke="#140d08" stroke-width="5" stroke-linejoin="round">
+      <path d="M 33 161 L 56 160 L 55 190 L 32 188 Z" fill="url(#toothEnamel)" />
+      <path d="M 56 160 L 89 162 L 87 196 L 55 190 Z" fill="url(#toothEnamel)" />
+      <path d="M 89 162 L 125 169 L 121 203 L 87 196 Z" fill="url(#toothEnamel)" />
+      <path d="M 125 169 L 159 182 L 153 212 L 121 203 Z" fill="url(#goldTooth)" />
+    </g>
+
+    <!-- ЧЁТНОЕ КОЛИЧЕСТВО: 4 крупных нижних резца -->
+    <g stroke="#140d08" stroke-width="5" stroke-linejoin="round">
+      <path d="M 34 188 L 56 190 L 55 213 L 35 209 Z" fill="url(#toothEnamel)" />
+      <path d="M 56 190 L 87 196 L 85 221 L 55 213 Z" fill="url(#toothEnamel)" />
+      <path d="M 87 196 L 120 203 L 117 227 L 85 221 Z" fill="url(#toothEnamel)" />
+      <path d="M 120 203 L 150 212 L 146 230 L 117 227 Z" fill="url(#toothEnamel)" />
+    </g>
+
+    <!-- Контрастные блики на зубах -->
+    <path d="M 64 166 L 73 167 L 71 183 L 63 181 Z" fill="#ffffff" opacity="0.85" />
+    <path d="M 96 169 L 107 171 L 104 188 L 94 186 Z" fill="#ffffff" opacity="0.9" />
+    <path d="M 132 177 L 143 180 L 138 195 L 129 192 Z" fill="#ffffff" opacity="0.95" />
+  </g>
+</svg>
